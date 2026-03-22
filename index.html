@@ -1,0 +1,745 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <title>IArcor</title>
+    <style>
+        @font-face {
+            font-family: "Outfit";
+            src: url("/assets/font/Outfit-VariableFont_wght.ttf") format("truetype");
+            font-weight: 100 900;
+            font-style: normal;
+        }
+        .font-outfit {
+            font-family: "Outfit", sans-serif;
+        }
+    </style>
+</head>
+<body class="
+flex flex-col
+font-outfit font-light
+bg-[url('assets/bg_img.webp')] bg-cover bg-center
+scroll-smooth
+">
+    <!-- FONDO ESTATICO
+        <div class="fixed inset-0 -z-10">
+            <img src="" class="w-full h-full object-cover">
+        </div>
+    -->
+    <header class="
+    flex fixed justify-between items-center self-center
+    h-14 w-[90%] m-2 py-4 px-6
+    bg-white/50 rounded-full backdrop-blur-sm shadow-lg z-10
+    group
+    sm:m-4
+    lg:max-w-[1200px]
+    ">
+        <div>
+            <a class="
+            bg-linear-to-r from-blue-500 to-teal-600
+            text-2xl font-medium tracking-tight text-transparent
+            bg-clip-text
+            " href="#">IArcor</a>
+        </div>
+        <div class="flex flex-row">
+            <div class="
+            hidden
+            px-2 p-4
+            text-teal-600 font-normal cursor-pointer
+            hover:text-blue-500
+            group-hover:text-gray-500
+            transition
+            lg:block
+            ">Acerca de IArcor</div>
+            <div class="
+            hidden
+            px-2 p-4
+            text-teal-600 font-normal cursor-pointer
+            hover:text-blue-500
+            group-hover:text-gray-500
+            transition
+            lg:block
+            ">Sustentabilidad</div>
+            <div class="
+            hidden
+            px-2 p-4
+            text-teal-600 font-normal cursor-pointer
+            hover:text-blue-500
+            group-hover:text-gray-500
+            transition
+            lg:block
+            ">Alimentación</div>
+            <div class="
+            hidden
+            px-2 p-4
+            text-teal-600 font-normal cursor-pointer
+            hover:text-blue-500
+            group-hover:text-gray-500
+            transition
+            lg:block
+            ">Prensa</div>
+            <div class="
+            hidden
+            px-2 p-4
+            text-teal-600 font-normal cursor-pointer
+            hover:text-blue-500
+            group-hover:text-gray-500
+            transition
+            lg:block
+            ">Recursos Humanos</div>
+        </div>
+        <div class="flex gap-3">
+            <a class="
+            text-teal-600
+            hover:text-blue-500
+            group-hover:text-gray-500
+            transition
+            " href="#"><svg class="size-6"><use href="./assets/svg/sprite.svg#gravity-ui--magnifier"></use></svg></a>
+            <a class="
+            text-teal-600
+            hover:text-blue-500
+            group-hover:text-gray-500
+            transition
+            " href="#"><svg class="size-6"><use href="./assets/svg/sprite.svg#gravity-ui--shopping-cart"></use></svg></a>
+            <a class="
+            text-teal-600
+            hover:text-blue-500
+            group-hover:text-gray-500
+            transition
+            lg:hidden
+            " href="#"><svg class="size-6"><use href="./assets/svg/sprite.svg#gravity-ui--equal"></use></svg></a>
+        </div>
+    </header>
+    <main class="flex flex-col gap-36">
+        <section class="
+        flex flex-col justify-end items-center
+        h-[500px]
+        sm:h-[400px]
+        ">
+            <img class="h-28" src="assets/svg/logos/logo_arcor_2.svg" alt="IArcor">
+            <h1 class="
+            text-6xl text-transparent font-medium tracking-tight
+            bg-linear-to-r from-blue-500 to-teal-600
+            bg-clip-text
+            ">IArcor</h1>
+            <div class="
+            flex flex-col justify-center items-center
+            gap-3 mt-14
+            sm:flex-row sm:gap-4
+            ">
+                <button class="
+                w-fit px-4 py-1
+                text-white bg-blue-500 rounded-full
+                hover:bg-teal-600 hover:shadow-lg hover:font-medium hover:tracking-wide
+                active:scale-95
+                transition-all duration-300
+                ">Trabaja con nosotros</button>
+                <button class="
+                w-fit px-4 py-1
+                text-teal-600 inset-ring ring-teal-600 rounded-full
+                hover:text-blue-500 hover:ring-blue-500 hover:shadow-lg hover:font-medium hover:tracking-wide hover:ring-1
+                active:scale-95
+                transition-all duration-300
+                ">¿Quienes somos?</button>
+            </div>
+        </section>
+        <section class="
+        flex flex-col
+        mx-4 max-w-[1000px] gap-4
+        sm:mx-8
+        lg:self-center
+        ">
+            <div class="
+            flex justify-center
+            w-full
+            bg-white/50 backdrop-blur-sm rounded-xl shadow-lg
+            ">
+                <h3 class="
+                p-2
+                text-4xl
+                text-blue-500
+                ">Conocé nuestros negocios</h3>
+            </div>
+            <div class="
+            flex
+            gap-4 px-1 pb-4
+            overflow-x-auto scroll-smooth snap-x snap-mandatory
+            lg:px-0
+            ">
+                <a href="#" class="
+                flex-shrink-1 flex flex-col
+                min-w-64 gap-3 p-5
+                bg-white/50 backdrop-blur-sm rounded-xl snap-start shadow-lg
+                hover:bg-white/60
+                focus:outline-1 focus:outline-teal-600
+                transition
+                group
+                ">
+                    <div class="flex-1 flex items-center">
+                        <h4 class="
+                        text-teal-600 text-2xl
+                        group-hover:font-normal
+                        transition-all duration-500
+                        ">Alimentos de consumo masivo</h4>
+                    </div>
+                    <p class="text-pretty">Elaboramos productos alimenticios dentro de las categorías de alimentos, golosinas, chocolates, galletas y helados.</p>
+                    <div class="flex rounded-lg overflow-hidden">
+                        <img class="
+                        w-full
+                        group-hover:scale-110
+                        transition duration-500
+                        " src="assets/img/cards-negocios/img1.webp" alt="Alimentos de consumo masivo">
+                    </div>
+                </a>
+                <a href="#" class="
+                flex-shrink-1 flex flex-col
+                min-w-64 gap-3 p-5
+                bg-white/50 backdrop-blur-sm rounded-xl snap-start shadow-lg
+                hover:bg-white/60
+                focus:outline-1 focus:outline-teal-600
+                transition
+                group
+                ">
+                    <div class="flex-1 flex items-center">
+                        <h4 class="
+                        text-teal-600 text-2xl
+                        group-hover:font-normal
+                        transition-all duration-500
+                        ">Agronegocios</h4>
+                    </div>
+                    <p class="text-pretty">Elaboramos productos agroindustriales, agregando valor y ofreciendo soluciones innovadoras a distintas industrias.</p>
+                    <div class="rounded-lg overflow-hidden">
+                        <img class="
+                        w-full
+                        group-hover:scale-110
+                        transition duration-500
+                        " src="assets/img/cards-negocios/img2.webp" alt="Alimentos de consumo masivo">
+                    </div>
+                </a>
+                <a href="#" class="
+                flex-shrink-1 flex flex-col
+                min-w-64 gap-3 p-5
+                bg-white/50 backdrop-blur-sm rounded-xl snap-start shadow-lg
+                hover:bg-white/60
+                focus:outline-1 focus:outline-teal-600
+                transition
+                group
+                ">
+                    <div class="flex-1 flex items-center">
+                        <h4 class="
+                        text-teal-600 text-2xl
+                        group-hover:font-normal
+                        transition-all duration-500
+                        ">Packaging</h4>
+                    </div>
+                    <p class="text-pretty">Lideramos el mercado de papel, cartón y flexibles, ofreciendo soluciones de packaging innovadoras y sustentables.</p>
+                    <div class="rounded-lg overflow-hidden">
+                        <img class="
+                        w-full
+                        group-hover:scale-110
+                        transition duration-500
+                        " src="assets/img/cards-negocios/img3.webp" alt="Alimentos de consumo masivo">
+                    </div>
+                </a>
+            </div>
+        </section>
+        <section class="
+        flex flex-col items-center self-center
+        mx-4 gap-4
+        sm:mx-8
+        lg:max-w-[1000px]
+        ">
+            <div class="
+            flex justify-center
+            w-full
+            bg-white/50 backdrop-blur-sm rounded-xl shadow-lg
+            ">
+                <h3 class="
+                p-2
+                text-4xl
+                text-blue-500
+                ">Grupo IArcor</h3>
+            </div>
+            <div class="
+            flex
+            gap-2 leading-5
+            sm:flex-col
+            lg:flex-row
+            ">
+                <ul class="
+                grid
+                gap-2
+                text-center text-pretty
+                sm:grid-cols-3 sm:grid-rows-3
+                sm:text-left
+                ">
+                    <li class="
+                    flex justify-center items-center relative
+                    bg-white/50 backdrop-blur-sm shadow-lg rounded-xl
+                    hover:bg-teal-100/60
+                    transition duration-300
+                    sm:items-end sm:justify-start
+                    ">
+                        <p class="py-2 px-3">Principal empresa de alimentos de Argentina.</p>
+                    </li>
+                    <li class="
+                    flex justify-center items-center
+                    bg-white/50 backdrop-blur-sm shadow-lg rounded-xl overflow-hidden
+                    hover:bg-amber-100/60
+                    transition duration-300
+                    sm:col-span-2
+                    sm:items-end sm:justify-start
+                    ">
+                        <div class="
+                        hidden absolute
+                        left-0 top-0 w-full h-full
+                        mask-[url('assets/img/boxes/box2.png')] mask-contain mask-no-repeat mask-top-right
+                        bg-amber-700
+                        hover:bg-amber-950
+                        transition
+                        sm:block
+                        "></div>
+                        <p class="py-2 px-3">63% de la energía utilizada proviene de fuentes renovables.</p>
+                    </li>
+                    <li class="
+                    flex justify-center items-center
+                    bg-white/50 backdrop-blur-sm shadow-lg rounded-xl overflow-hidden
+                    hover:bg-blue-200/60
+                    transition duration-300
+                    sm:row-span-2 sm:col-span-2
+                    sm:items-end sm:justify-start
+                    ">
+                        <div class="
+                        hidden absolute
+                        left-0 top-0 w-full h-full
+                        mask-[url('assets/img/boxes/box3.png')] mask-cover mask-no-repeat mask-center
+                        bg-blue-700
+                        hover:bg-blue-950
+                        transition
+                        sm:block
+                        "></div>
+                        <p class="py-2 px-3">49 plantas industriales en el mundo.</p>
+                    </li>
+                    <li class="
+                    flex justify-center items-center
+                    bg-white/50 backdrop-blur-sm shadow-lg rounded-xl
+                    hover:bg-teal-100/60
+                    transition duration-300
+                    sm:items-end sm:justify-start
+                    ">
+                        <p class="py-2 px-3">Mayor productor de papel de Argentina y un referente en Sudamérica.</p>
+                    </li>
+                    <li class="
+                    flex justify-center items-center
+                    bg-white/50 backdrop-blur-sm shadow-lg rounded-xl
+                    hover:bg-amber-100/60
+                    transition duration-300
+                    sm:items-end sm:justify-start
+                    ">
+                        <p class="py-2 px-3">Primer productor de harina de maíz de Argentina.</p>
+                    </li>
+                </ul>
+                <ul class="
+                grid
+                gap-2
+                text-center text-pretty
+                sm:grid-cols-3 sm:grid-rows-3
+                sm:text-left
+                ">
+                    <li class="
+                    flex justify-center items-center
+                    bg-white/50 backdrop-blur-sm shadow-lg rounded-xl
+                    hover:bg-amber-100/60
+                    transition duration-300
+                    sm:items-end sm:justify-start
+                    ">
+                        <p class="py-2 px-3">Exportador Nº 1 de golosinas de Argentina, Chile y Perú.</p>
+                    </li>
+                    <li class="
+                    flex justify-center items-center
+                    bg-white/50 backdrop-blur-sm shadow-lg rounded-xl overflow-hidden
+                    hover:bg-teal-100/60
+                    transition duration-300
+                    sm:row-span-2 sm:col-span-2
+                    sm:items-end sm:justify-start
+                    ">
+                        <div class="
+                        hidden absolute
+                        left-0 top-0 w-full h-full
+                        mask-[url('assets/img/boxes/box7.png')] mask-cover mask-no-repeat mask-center
+                        bg-teal-700
+                        hover:bg-teal-950
+                        transition
+                        sm:block
+                        "></div>
+                        <p class="py-2 px-3">Empresa líder en la producción de galletas, alfajores y cereales en la región.</p>
+                    </li>
+                    <li class="
+                    flex justify-center items-center
+                    bg-white/50 backdrop-blur-sm shadow-lg rounded-xl
+                    hover:bg-teal-100/60
+                    transition duration-300
+                    sm:items-end sm:justify-start
+                    ">
+                        <p class="py-2 px-3">Más de 20 mil colaboradores en todo el mundo.</p>
+                    </li>
+                    <li class="
+                    flex justify-center items-center
+                    bg-white/50 backdrop-blur-sm shadow-lg rounded-xl overflow-hidden
+                    hover:bg-blue-200/60
+                    transition duration-300
+                    sm:items-end sm:justify-start
+                    ">
+                        <div class="
+                        hidden absolute
+                        left-0 top-0 w-full h-full
+                        mask-[url('assets/img/boxes/box9.png')] mask-cover mask-no-repeat mask-right
+                        bg-blue-700
+                        hover:bg-blue-950
+                        transition
+                        sm:block
+                        "></div>
+                        <p class="py-2 px-3">Primer productor mundial de caramelos duros.</p>
+                    </li>
+                    <li class="
+                    flex justify-center items-center
+                    bg-white/50 backdrop-blur-sm shadow-lg rounded-xl overflow-hidden
+                    hover:bg-amber-100/60
+                    transition duration-300
+                    sm:col-span-2
+                    sm:items-end sm:justify-start
+                    ">
+                        <div class="
+                        hidden absolute
+                        left-0 top-0 w-full h-full
+                        mask-[url('assets/img/boxes/box10.png')] mask-contain mask-no-repeat mask-right
+                        bg-amber-700
+                        hover:bg-amber-950
+                        transition
+                        sm:block
+                        "></div>
+                        <p class="py-2 px-3">Más de 234 mil toneladas de papeles reciclados que utilizamos en la elaboración de cajas.</p>
+                    </li>
+                </ul>
+            </div>
+        </section>
+        <section class="
+        flex flex-col self-center
+        mx-4 gap-4 max-w-[500px]
+        sm:mx-8
+        lg:max-w-[1000px]
+        ">
+            <div class="
+            flex justify-center
+            w-full
+            bg-white/50 backdrop-blur-sm rounded-xl shadow-lg
+            ">
+                <h3 class="
+                p-2
+                text-4xl
+                text-blue-500
+                ">Últimas Novedades</h3>
+            </div>
+            <div class="
+            flex flex-col
+            gap-4
+            lg:flex-row
+            ">
+                <a class="
+                flex flex-col
+                pb-12 h-fit
+                bg-white/50 backdrop-blur-sm rounded-xl shadow-lg overflow-hidden
+                hover:bg-white/60
+                focus:outline-1 focus:outline-teal-600
+                group
+                " href="#">
+                    <img src="assets/img/news/img5.webp" alt="Pascuas Mágicas">
+                    <p class="
+                    leading-7 p-3
+                    text-blue-500 text-2xl text-pretty
+                    group-hover:text-teal-600
+                    transition
+                    ">Conocé lo mágico de estas pascuas</p>
+                    <p class="
+                    absolute
+                    right-0 bottom-0 mx-4 my-1
+                    group-hover:text-teal-600
+                    transition
+                    ">Leer más</p>
+                </a>
+                <div class="
+                flex flex-col
+                gap-4
+                ">
+                    <a class="
+                    flex
+                    h-28 max-w-[500px]
+                    bg-white/50 backdrop-blur-sm rounded-xl shadow-lg overflow-hidden
+                    hover:bg-white/60
+                    focus:outline-1 focus:outline-teal-600
+                    transition
+                    group
+                    " href="#">
+                        <div class="
+                        flex
+                        h-full
+                        aspect-4/3
+                        ">
+                            <div class="overflow-hidden">
+                                <img class="
+                                w-full
+                                object-cover
+                                group-hover:scale-110
+                                transition duration-500
+                                " src="assets/img/news/img4.webp" alt="Areas naturales">
+                            </div>
+                        </div>
+                        <p class="
+                        p-3
+                        text-pretty line-clamp-4 leading-5
+                        mask-b-from-20% mask-b-to-75%
+                        group-hover:text-gray-800
+                        ">Comunicado para la comunicad celíaca sobre productos de chocolate y baños de repostería bajo las marcas Hamlet, Sapito, Cofler Block, Arcor y Bon o Bon.</p>
+                        <p class="
+                        absolute
+                        right-0 bottom-0 mx-4 my-1
+                        group-hover:text-blue-500
+                        transition
+                        ">Leer más</p>
+                    </a>
+                    <a class="
+                    flex
+                    h-28 max-w-[500px]
+                    bg-white/50 backdrop-blur-sm rounded-xl shadow-lg overflow-hidden
+                    hover:bg-white/60
+                    focus:outline-1 focus:outline-teal-600
+                    transition
+                    group
+                    " href="#">
+                        <div class="
+                        flex
+                        h-full
+                        aspect-4/3
+                        ">
+                            <div class="overflow-hidden">
+                                <img class="
+                                w-full
+                                object-cover
+                                group-hover:scale-110
+                                transition duration-500
+                                " src="assets/img/news/img3.webp" alt="Areas naturales">
+                            </div>
+                        </div>
+                        <p class="
+                        p-3
+                        text-pretty line-clamp-4 leading-5
+                        mask-b-from-20% mask-b-to-75%
+                        group-hover:text-gray-800
+                        ">Preservamos áreas naturales para la sostenibilidad del planeta y para vivir mejor.</p>
+                        <p class="
+                        absolute
+                        right-0 bottom-0 mx-4 my-1
+                        group-hover:text-blue-500
+                        transition
+                        ">Leer más</p>
+                    </a>
+                    <a class="
+                    flex
+                    h-28 max-w-[500px]
+                    bg-white/50 backdrop-blur-sm rounded-xl shadow-lg overflow-hidden
+                    hover:bg-white/60
+                    focus:outline-1 focus:outline-teal-600
+                    transition
+                    group
+                    " href="#">
+                        <div class="
+                        flex
+                        h-full
+                        aspect-4/3
+                        ">
+                            <div class="overflow-hidden">
+                                <img class="
+                                w-full
+                                object-cover
+                                group-hover:scale-110
+                                transition duration-500
+                                " src="assets/img/news/img2.webp" alt="Areas naturales">
+                            </div>
+                        </div>
+                        <p class="
+                        p-3
+                        text-pretty line-clamp-4 leading-5
+                        mask-b-from-20% mask-b-to-75%
+                        group-hover:text-gray-800
+                        ">Arcor no da lo mismo, priorizamos lo más importante.</p>
+                        <p class="
+                        absolute
+                        right-0 bottom-0 mx-4 my-1
+                        group-hover:text-blue-500
+                        transition
+                        ">Leer más</p>
+                    </a>
+                    <a class="
+                    flex
+                    h-28 max-w-[500px]
+                    bg-white/50 backdrop-blur-sm rounded-xl shadow-lg overflow-hidden
+                    hover:bg-white/60
+                    focus:outline-1 focus:outline-teal-600
+                    transition
+                    group
+                    " href="#">
+                        <div class="
+                        flex
+                        h-full
+                        aspect-4/3
+                        ">
+                            <div class="overflow-hidden">
+                                <img class="
+                                w-full
+                                object-cover
+                                group-hover:scale-110
+                                transition duration-500
+                                " src="assets/img/news/img1.webp" alt="Areas naturales">
+                            </div>
+                        </div>
+                        <p class="
+                        p-3
+                        text-pretty line-clamp-4 leading-5
+                        mask-b-from-20% mask-b-to-75%
+                        group-hover:text-gray-800
+                        ">Presentamos Universo Arcor, una plataforma educativa para que escuelas de todo el país conzocan nuestras fabricas.</p>
+                        <p class="
+                        absolute
+                        right-0 bottom-0 mx-4 my-1
+                        group-hover:text-blue-500
+                        transition
+                        ">Leer más</p>
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer class="
+    flex flex-col items-center
+    h-64 gap-4 p-6 mt-36
+    bg-blue-500
+    ">
+        <img class="size-20" src="assets/svg/logos/logo_arcor_W.svg" alt="IArcor">
+        <div class="flex gap-4 text-white text-xs">
+            <p>&copy;IArcor 2026</p>
+            <p>Todos los derechos reservados</p>
+        </div>
+        <div class="flex gap-4">
+            <div class="
+            relative inline-block
+            w-fit
+            text-white text-xs uppercase
+            group
+            ">
+                <span class="relative z-10">
+                    <a href="#" class="
+                    focus:outline-1 focus:outline-white
+                    ">Contacto</a>
+                </span>
+                <span class="
+                absolute
+                left-0 -bottom-px h-px w-full
+                bg-white
+                origin-center scale-x-0
+                group-hover:scale-x-100
+                transition-transform duration-300
+                "></span>
+            </div>
+            <div class="
+            relative inline-block
+            w-fit
+            text-white text-xs uppercase
+            group
+            ">
+                <span class="relative z-10">
+                    <a href="#" class="
+                    focus:outline-1 focus:outline-white
+                    ">Términos de uso</a>
+                </span>
+                <span class="
+                absolute
+                left-0 -bottom-px h-px w-full
+                bg-white
+                origin-center scale-x-0
+                group-hover:scale-x-100
+                transition-transform duration-300
+                "></span>
+            </div>
+        </div>
+        <ul class="flex gap-2">
+            <li>
+                <a class="
+                focus:outline-1 focus:outline-white
+                " href="#">
+                    <svg class="
+                    size-6
+                    text-white
+                    opacity-50
+                    hover:opacity-100
+                    transition-opacity duration-300
+                    "><use href="./assets/svg/sprite.svg#mingcute--facebook-fill"></use></svg>
+                </a>
+            </li>
+            <li>
+                <a class="
+                focus:outline-1 focus:outline-white
+                " href="#">
+                    <svg class="
+                    size-6
+                    text-white
+                    opacity-50
+                    hover:opacity-100
+                    transition-opacity duration-300
+                    "><use href="./assets/svg/sprite.svg#mingcute--social-x-fill"></use></svg>
+                </a>
+            </li>
+            <li>
+                <a class="
+                focus:outline-1 focus:outline-white
+                " href="#">
+                    <svg class="
+                    size-6
+                    text-white
+                    opacity-50
+                    hover:opacity-100
+                    transition-opacity duration-300
+                    "><use href="./assets/svg/sprite.svg#mingcute--instagram-fill"></use></svg>
+                </a>
+            </li>
+            <li>
+                <a class="
+                focus:outline-1 focus:outline-white
+                " href="#">
+                    <svg class="
+                    size-6
+                    text-white
+                    opacity-50
+                    hover:opacity-100
+                    transition-opacity duration-300
+                    "><use href="./assets/svg/sprite.svg#mingcute--youtube-fill"></use></svg>
+                </a>
+            </li>
+            <li>
+                <a class="
+                focus:outline-1 focus:outline-white
+                " href="#">
+                    <svg class="
+                    size-6
+                    text-white
+                    opacity-50
+                    hover:opacity-100
+                    transition-opacity duration-300
+                    "><use href="./assets/svg/sprite.svg#mingcute--linkedin-fill"></use></svg>
+                </a>
+            </li>
+        </ul>
+    </footer>
+</body>
+</html>
